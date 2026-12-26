@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Rodar Benchmark
+Comment=Executa o benchmark YOLO NCNN nos videos e gera o ZIP final
+Exec=lxterminal --geometry=112x34 -t "INDIN 2027 - Benchmark RPi 5" -e "/home/jair/Desktop/indin2027/iniciar_benchmark.sh"
+Icon=utilities-terminal
+Terminal=false
+Categories=Utility;

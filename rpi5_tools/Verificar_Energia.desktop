@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Verificar Energia
+Comment=Verifica tensao da fonte e modo de potencia do RPi 5
+Exec=lxterminal --geometry=78x18 -t "Status de Energia - RPi 5" -e "/home/jair/Desktop/indin2027/ver_energia.sh"
+Icon=battery
+Terminal=false
+Categories=System;

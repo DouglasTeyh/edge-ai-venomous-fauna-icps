@@ -1,0 +1,11 @@
+[Unit]
+Description=Auto-detect RPi 5 power supply (5V/5A vs <5A) and adjust config
+After=local-fs.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/auto-power-profile.sh --on-boot
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
