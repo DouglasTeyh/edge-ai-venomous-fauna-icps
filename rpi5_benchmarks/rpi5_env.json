@@ -1,0 +1,28 @@
+{
+  "board_model": "Raspberry Pi 5 Model B Rev 1.0",
+  "uname": {
+    "system": "Linux",
+    "node": "raspberrypi",
+    "release": "6.12.87+rpt-rpi-2712",
+    "version": "#1 SMP PREEMPT Debian 1:6.12.87-1+rpt1~bookworm (2026-05-12)",
+    "machine": "aarch64",
+    "processor": ""
+  },
+  "python": "3.11.2",
+  "torch": "2.16.0+cpu",
+  "ultralytics": "8.4.262",
+  "ncnn": "1.0.20261020",
+  "cv2": "5.1.0",
+  "cpu_affinity": "0,1 (2 cores)",
+  "omp_num_threads": 2,
+  "scaling_max_freq_khz": "1500000",
+  "arm_clock_hz": "frequency(0)=2000027008",
+  "throttled_start": "throttled=0x50000",
+  "cpu_temp_start_c": 43.3,
+  "config_arm_freq": [
+    "arm_freq=2000"
+  ],
+  "warmup": 3,
+  "measured_frames": 20,
+  "input_resolution": "1280x720"
+}
