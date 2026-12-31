@@ -110,7 +110,6 @@ if ! cmp -s "$TMP_CFG" "$LIVE_CFG"; then
 fi
 rm -f "$TMP_CFG"
 
-# Apply runtime CPU ceiling immediately
 if [ -f /sys/devices/system/cpu/cpufreq/policy0/scaling_max_freq ]; then
   if [ "$TARGET_MODE" = "FULL_5A" ]; then
     MAX_SYS=$(cat /sys/devices/system/cpu/cpufreq/policy0/cpuinfo_max_freq 2>/dev/null || echo 2400000)

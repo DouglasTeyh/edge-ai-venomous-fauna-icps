@@ -1,0 +1,7 @@
+video,model,imgsz,frames_tested,mean_ms,std_ms,p50_ms,p95_ms,min_ms,max_ms,fps,ram_mb_mean,ram_mb_max,cpu_temp_max_c,throttled,total_detections,frames_with_detections,snake_count,scorpion_count,spider_count,avg_conf
+07_spider_armadeira_residencial.mp4,yolov8n_416_ncnn_model,416,210,44.8,5.33,44.39,44.57,43.73,121.59,22.32,639.8,642.7,53.2,throttled=0x50000,208,205,0,10,198,0.841
+07_spider_armadeira_residencial.mp4,yolov8n_640_ncnn_model,640,210,104.79,1.22,104.66,105.17,103.85,120.29,9.54,660.5,660.6,54.3,throttled=0x50000,206,204,0,10,196,0.792
+07_spider_armadeira_residencial.mp4,yolo11n_416_ncnn_model,416,210,45.86,2.05,45.67,45.86,44.97,74.91,21.81,661.0,661.0,54.3,throttled=0x50000,210,208,0,17,193,0.839
+07_spider_armadeira_residencial.mp4,yolo11n_640_ncnn_model,640,210,109.88,1.23,109.8,110.13,108.63,125.25,9.1,661.0,661.1,55.4,throttled=0x50000,195,193,0,10,185,0.845
+07_spider_armadeira_residencial.mp4,yolo26n_416_ncnn_model,416,210,44.06,1.58,43.97,44.18,43.12,66.7,22.7,661.1,661.1,55.4,throttled=0x50000,205,204,0,12,193,0.86
+07_spider_armadeira_residencial.mp4,yolo26n_640_ncnn_model,640,210,106.1,1.69,105.97,106.36,105.02,129.61,9.42,661.1,661.1,56.0,throttled=0x50000,197,196,0,6,191,0.874

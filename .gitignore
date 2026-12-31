@@ -2,9 +2,12 @@
 __pycache__/
 *.pt
 *.onnx
+*.tflite
+*.mp4
 *.zip
 runs/
 raw_datasets/
 unified_dataset/
+Relatorio_Tecnico_*.pdf
 
 rpi_deploy/

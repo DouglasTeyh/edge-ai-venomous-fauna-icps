@@ -1,0 +1,10 @@
+{
+  "video": "07_spider_armadeira_residencial.mp4",
+  "total_frames": 210,
+  "inferences_executed": 124,
+  "triggered_motion": 124,
+  "triggered_idle": 0,
+  "inferences_saved_pct": 41.0,
+  "mean_inf_ms": 44.47,
+  "total_detections": 119
+}

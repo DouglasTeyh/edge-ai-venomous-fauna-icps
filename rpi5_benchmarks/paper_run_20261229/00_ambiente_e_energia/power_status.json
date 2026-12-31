@@ -1,0 +1,13 @@
+{
+  "mode": "ECO_LOW_POWER",
+  "max_current_ma": 900,
+  "ext5v_v": 5.053,
+  "throttled": "0x50000",
+  "hailo_detected": true,
+  "cpu_affinity": "0,1",
+  "threads": 2,
+  "freq_mhz": 1500,
+  "inter_frame_sleep_s": 0.05,
+  "config_changed": false,
+  "checked_at": "2026-12-29T00:37:51-03:00"
+}

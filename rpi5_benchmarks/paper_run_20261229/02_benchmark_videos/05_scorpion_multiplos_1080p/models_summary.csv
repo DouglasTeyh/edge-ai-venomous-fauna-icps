@@ -1,0 +1,7 @@
+video,model,imgsz,frames_tested,mean_ms,std_ms,p50_ms,p95_ms,min_ms,max_ms,fps,ram_mb_mean,ram_mb_max,cpu_temp_max_c,throttled,total_detections,frames_with_detections,snake_count,scorpion_count,spider_count,avg_conf
+05_scorpion_multiplos_1080p.mp4,yolov8n_416_ncnn_model,416,300,45.26,2.04,45.11,45.68,44.22,79.18,22.09,1152.2,1152.2,57.6,throttled=0x50000,248,223,17,207,24,0.605
+05_scorpion_multiplos_1080p.mp4,yolov8n_640_ncnn_model,640,300,104.04,2.06,103.91,104.3,102.88,131.36,9.61,1170.8,1170.8,58.2,throttled=0x50000,257,231,14,224,19,0.63
+05_scorpion_multiplos_1080p.mp4,yolo11n_416_ncnn_model,416,300,46.61,1.59,46.59,46.86,45.79,67.68,21.45,1170.8,1173.5,57.6,throttled=0x50000,214,195,13,191,10,0.629
+05_scorpion_multiplos_1080p.mp4,yolo11n_640_ncnn_model,640,300,108.9,1.18,108.92,109.28,107.47,127.06,9.18,1170.8,1170.8,58.7,throttled=0x50000,196,192,11,176,9,0.643
+05_scorpion_multiplos_1080p.mp4,yolo26n_416_ncnn_model,416,300,44.72,1.58,44.72,45.12,43.91,67.11,22.36,1170.7,1172.9,58.2,throttled=0x50000,210,188,34,166,10,0.635
+05_scorpion_multiplos_1080p.mp4,yolo26n_640_ncnn_model,640,300,105.27,1.84,105.14,105.71,104.06,125.43,9.5,1170.9,1170.9,58.7,throttled=0x50000,232,196,24,203,5,0.674

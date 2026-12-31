@@ -1,0 +1,10 @@
+{
+  "video": "06_scorpion_cimento_externo.mp4",
+  "total_frames": 450,
+  "inferences_executed": 450,
+  "triggered_motion": 450,
+  "triggered_idle": 0,
+  "inferences_saved_pct": 0.0,
+  "mean_inf_ms": 45.81,
+  "total_detections": 188
+}

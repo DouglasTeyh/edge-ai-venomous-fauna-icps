@@ -1,0 +1,10 @@
+{
+  "video": "04_scorpion_piso_residencial.mp4",
+  "total_frames": 600,
+  "inferences_executed": 600,
+  "triggered_motion": 600,
+  "triggered_idle": 0,
+  "inferences_saved_pct": 0.0,
+  "mean_inf_ms": 47.29,
+  "total_detections": 260
+}

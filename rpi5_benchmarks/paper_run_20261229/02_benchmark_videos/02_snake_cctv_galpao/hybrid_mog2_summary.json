@@ -1,0 +1,10 @@
+{
+  "video": "02_snake_cctv_galpao.mp4",
+  "total_frames": 1140,
+  "inferences_executed": 43,
+  "triggered_motion": 36,
+  "triggered_idle": 7,
+  "inferences_saved_pct": 96.2,
+  "mean_inf_ms": 44.62,
+  "total_detections": 0
+}

@@ -1,0 +1,10 @@
+{
+  "video": "03_snake_folhagem_closeup.mp4",
+  "total_frames": 1199,
+  "inferences_executed": 1193,
+  "triggered_motion": 1193,
+  "triggered_idle": 0,
+  "inferences_saved_pct": 0.5,
+  "mean_inf_ms": 44.89,
+  "total_detections": 1031
+}

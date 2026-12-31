@@ -1,0 +1,7 @@
+video,model,imgsz,frames_tested,mean_ms,std_ms,p50_ms,p95_ms,min_ms,max_ms,fps,ram_mb_mean,ram_mb_max,cpu_temp_max_c,throttled,total_detections,frames_with_detections,snake_count,scorpion_count,spider_count,avg_conf
+04_scorpion_piso_residencial.mp4,yolov8n_416_ncnn_model,416,300,45.24,4.73,44.81,45.41,44.35,123.69,22.1,1151.2,1154.1,57.1,throttled=0x50000,143,130,132,5,6,0.582
+04_scorpion_piso_residencial.mp4,yolov8n_640_ncnn_model,640,300,103.62,1.81,103.38,104.1,102.73,125.76,9.65,1170.5,1175.2,58.2,throttled=0x50000,149,123,99,47,3,0.546
+04_scorpion_piso_residencial.mp4,yolo11n_416_ncnn_model,416,300,46.4,1.13,46.49,46.79,45.74,65.0,21.55,1170.5,1172.5,57.6,throttled=0x50000,195,153,187,8,0,0.518
+04_scorpion_piso_residencial.mp4,yolo11n_640_ncnn_model,640,300,108.69,1.65,108.32,109.17,107.84,122.81,9.2,1170.5,1170.6,58.2,throttled=0x50000,109,106,103,0,6,0.577
+04_scorpion_piso_residencial.mp4,yolo26n_416_ncnn_model,416,300,44.79,2.1,44.32,45.16,43.94,69.07,22.33,1170.5,1172.9,57.6,throttled=0x50000,130,128,112,18,0,0.584
+04_scorpion_piso_residencial.mp4,yolo26n_640_ncnn_model,640,300,105.26,1.05,105.16,106.05,104.27,119.87,9.5,1170.1,1177.0,57.6,throttled=0x50000,100,97,92,6,2,0.573

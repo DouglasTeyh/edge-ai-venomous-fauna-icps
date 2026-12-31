@@ -41,7 +41,6 @@ SYNTH_WARMUP = 3
 SYNTH_FRAMES = 20
 IDLE_SCAN_SEC = 5.0
 
-# ANSI colors
 RESET = "\033[0m"
 BOLD = "\033[1m"
 DIM = "\033[2m"
@@ -230,7 +229,6 @@ def extract_sampled_frames(video_path: Path, max_frames: int) -> tuple[dict, lis
     fourcc_int = int(cap.get(cv2.CAP_PROP_FOURCC))
     codec = "".join([chr((fourcc_int >> 8 * i) & 0xFF) for i in range(4)]).strip("\x00")
 
-    # Count actual frames if container metadata is missing/zero
     all_indices = None
     if total_frames > 0:
         if total_frames <= max_frames:
@@ -291,7 +289,6 @@ def benchmark_single_video(video_path: Path, vid_out_dir: Path, sleep_s: float) 
         for m_idx, (model_name, imgsz) in enumerate(MODELS, 1):
             cprint(f"    {BLUE}→ [{m_idx}/{len(MODELS)}] {model_name}{RESET}")
             model = YOLO(str(BASE_DIR / model_name), task="detect")
-            # Warmup on first frame
             model.predict(sampled_frames[0][1], imgsz=imgsz, conf=CONF_THRESH, verbose=False)
 
             times, rams, temps, confs = [], [], [], []
@@ -370,11 +367,9 @@ def benchmark_single_video(video_path: Path, vid_out_dir: Path, sleep_s: float) 
         sw.writeheader()
         sw.writerows(model_summaries)
 
-    # Free sampled frames before full-video MOG2 hybrid pass
     del sampled_frames
     gc.collect()
 
-    # Hybrid MOG2 + Idle Scan pass over 100% of frames + annotated preview MP4
     cprint(f"    {MAGENTA}→ Pipeline Hibrido MOG2 (yolo26n_416, 100% dos frames + preview MP4){RESET}")
     model = YOLO(str(BASE_DIR / "yolo26n_416_ncnn_model"), task="detect")
     fgbg = cv2.createBackgroundSubtractorMOG2(history=300, varThreshold=25, detectShadows=False)

@@ -1,0 +1,152 @@
+[00:37:53] ======================================================================
+[00:37:53]    INDIN 2027 — SUITE DE BENCHMARK RASPBERRY PI 5 (YOLO + NCNN)      
+[00:37:53] ======================================================================
+[00:37:53]   Energia     : ● MODO SEGURO < 5A (Sem throttling / Sem desligar)
+[00:37:53]   Fonte       : 900 mA | 5V: 5.053 V | Throttled: 0x50000 | Temp: 49.4 °C
+[00:37:53]   CPU Exec    : 1500 MHz | Nucleos: 0,1 (2 threads)
+[00:37:53]   Pasta Videos: /home/jair/Desktop/indin2027/VIDEOS_PARA_TESTAR
+[00:37:53]   Videos (7) : 01_snake_galpao_rural.mp4, 02_snake_cctv_galpao.mp4, 03_snake_folhagem_closeup.mp4, 04_scorpion_piso_residencial.mp4, 05_scorpion_multiplos_1080p.mp4, 06_scorpion_cimento_externo.mp4, 07_spider_armadeira_residencial.mp4
+[00:37:53] ======================================================================
+
+[00:37:53] [ETAPA 1/3] Benchmark Sintetico Baseline (1280x720, 6 modelos NCNN)
+[00:37:53]   → [1/6] yolov8n_416_ncnn_model (imgsz=416)
+[00:37:55]     ✓ Media: 44.97 ms (22.24 FPS) | Temp max: 52.1 °C
+[00:37:56]   → [2/6] yolov8n_640_ncnn_model (imgsz=640)
+[00:38:00]     ✓ Media: 103.34 ms (9.68 FPS) | Temp max: 52.7 °C
+[00:38:00]   → [3/6] yolo11n_416_ncnn_model (imgsz=416)
+[00:38:02]     ✓ Media: 45.93 ms (21.77 FPS) | Temp max: 52.7 °C
+[00:38:03]   → [4/6] yolo11n_640_ncnn_model (imgsz=640)
+[00:38:06]     ✓ Media: 108.01 ms (9.26 FPS) | Temp max: 52.1 °C
+[00:38:07]   → [5/6] yolo26n_416_ncnn_model (imgsz=416)
+[00:38:09]     ✓ Media: 44.06 ms (22.69 FPS) | Temp max: 51.6 °C
+[00:38:09]   → [6/6] yolo26n_640_ncnn_model (imgsz=640)
+[00:38:13]     ✓ Media: 104.61 ms (9.56 FPS) | Temp max: 52.7 °C
+[00:38:13] 
+[00:38:13] [ETAPA 2/3] Benchmark nos Videos (7 encontrados)
+[00:38:13]   === Video 1/7: 01_snake_galpao_rural.mp4 ===
+[00:38:19]   Video: 01_snake_galpao_rural.mp4 | 720x1280 @ 30.0fps | 900 frames (30.0s) | Amostra 6 modelos: 300 frames
+[00:38:19]     → [1/6] yolov8n_416_ncnn_model
+[00:38:49]       ✓ 22.08 FPS (45.3 ms) | Detecções: 136 (snake:0 scorp:134 spider:2)
+[00:38:49]     → [2/6] yolov8n_640_ncnn_model
+[00:39:36]       ✓ 9.58 FPS (104.36 ms) | Detecções: 127 (snake:2 scorp:125 spider:0)
+[00:39:37]     → [3/6] yolo11n_416_ncnn_model
+[00:40:06]       ✓ 21.43 FPS (46.67 ms) | Detecções: 205 (snake:0 scorp:204 spider:1)
+[00:40:07]     → [4/6] yolo11n_640_ncnn_model
+[00:40:55]       ✓ 9.19 FPS (108.76 ms) | Detecções: 53 (snake:0 scorp:49 spider:4)
+[00:40:56]     → [5/6] yolo26n_416_ncnn_model
+[00:41:25]       ✓ 22.44 FPS (44.57 ms) | Detecções: 102 (snake:21 scorp:81 spider:0)
+[00:41:25]     → [6/6] yolo26n_640_ncnn_model
+[00:42:13]       ✓ 9.52 FPS (105.01 ms) | Detecções: 65 (snake:1 scorp:64 spider:0)
+[00:42:13]     → Pipeline Hibrido MOG2 (yolo26n_416, 100% dos frames + preview MP4)
+[00:43:59]       ✓ MOG2 concluido: 897/900 inferencias (0.3% economizadas) | preview salvo
+
+[00:43:59]   === Video 2/7: 02_snake_cctv_galpao.mp4 ===
+[00:44:01]   Video: 02_snake_cctv_galpao.mp4 | 720x540 @ 30.0fps | 1140 frames (38.0s) | Amostra 6 modelos: 300 frames
+[00:44:01]     → [1/6] yolov8n_416_ncnn_model
+[00:44:30]       ✓ 22.65 FPS (44.15 ms) | Detecções: 198 (snake:198 scorp:0 spider:0)
+[00:44:31]     → [2/6] yolov8n_640_ncnn_model
+[00:45:18]       ✓ 9.65 FPS (103.67 ms) | Detecções: 0 (snake:0 scorp:0 spider:0)
+[00:45:18]     → [3/6] yolo11n_416_ncnn_model
+[00:45:48]       ✓ 22.21 FPS (45.02 ms) | Detecções: 86 (snake:79 scorp:7 spider:0)
+[00:45:48]     → [4/6] yolo11n_640_ncnn_model
+[00:46:36]       ✓ 9.2 FPS (108.69 ms) | Detecções: 0 (snake:0 scorp:0 spider:0)
+[00:46:37]     → [5/6] yolo26n_416_ncnn_model
+[00:47:06]       ✓ 23.01 FPS (43.45 ms) | Detecções: 0 (snake:0 scorp:0 spider:0)
+[00:47:06]     → [6/6] yolo26n_640_ncnn_model
+[00:47:54]       ✓ 9.52 FPS (105.05 ms) | Detecções: 25 (snake:25 scorp:0 spider:0)
+[00:47:54]     → Pipeline Hibrido MOG2 (yolo26n_416, 100% dos frames + preview MP4)
+[00:48:09]       ✓ MOG2 concluido: 43/1140 inferencias (96.2% economizadas) | preview salvo
+
+[00:48:09]   === Video 3/7: 03_snake_folhagem_closeup.mp4 ===
+[00:48:14]   Video: 03_snake_folhagem_closeup.mp4 | 1080x640 @ 59.94fps | 1199 frames (20.0s) | Amostra 6 modelos: 300 frames
+[00:48:14]     → [1/6] yolov8n_416_ncnn_model
+[00:48:44]       ✓ 22.58 FPS (44.29 ms) | Detecções: 236 (snake:236 scorp:0 spider:0)
+[00:48:44]     → [2/6] yolov8n_640_ncnn_model
+[00:49:31]       ✓ 9.6 FPS (104.15 ms) | Detecções: 260 (snake:258 scorp:1 spider:1)
+[00:49:32]     → [3/6] yolo11n_416_ncnn_model
+[00:50:01]       ✓ 21.96 FPS (45.54 ms) | Detecções: 201 (snake:196 scorp:0 spider:5)
+[00:50:02]     → [4/6] yolo11n_640_ncnn_model
+[00:50:50]       ✓ 9.16 FPS (109.14 ms) | Detecções: 266 (snake:265 scorp:1 spider:0)
+[00:50:51]     → [5/6] yolo26n_416_ncnn_model
+[00:51:20]       ✓ 22.78 FPS (43.9 ms) | Detecções: 255 (snake:255 scorp:0 spider:0)
+[00:51:20]     → [6/6] yolo26n_640_ncnn_model
+[00:52:08]       ✓ 9.43 FPS (106.02 ms) | Detecções: 282 (snake:282 scorp:0 spider:0)
+[00:52:09]     → Pipeline Hibrido MOG2 (yolo26n_416, 100% dos frames + preview MP4)
+[00:54:26]       ✓ MOG2 concluido: 1193/1199 inferencias (0.5% economizadas) | preview salvo
+
+[00:54:26]   === Video 4/7: 04_scorpion_piso_residencial.mp4 ===
+[00:54:31]   Video: 04_scorpion_piso_residencial.mp4 | 720x1280 @ 30.0fps | 600 frames (20.0s) | Amostra 6 modelos: 300 frames
+[00:54:31]     → [1/6] yolov8n_416_ncnn_model
+[00:55:00]       ✓ 22.1 FPS (45.24 ms) | Detecções: 143 (snake:132 scorp:5 spider:6)
+[00:55:00]     → [2/6] yolov8n_640_ncnn_model
+[00:55:47]       ✓ 9.65 FPS (103.62 ms) | Detecções: 149 (snake:99 scorp:47 spider:3)
+[00:55:48]     → [3/6] yolo11n_416_ncnn_model
+[00:56:18]       ✓ 21.55 FPS (46.4 ms) | Detecções: 195 (snake:187 scorp:8 spider:0)
+[00:56:18]     → [4/6] yolo11n_640_ncnn_model
+[00:57:07]       ✓ 9.2 FPS (108.69 ms) | Detecções: 109 (snake:103 scorp:0 spider:6)
+[00:57:07]     → [5/6] yolo26n_416_ncnn_model
+[00:57:37]       ✓ 22.33 FPS (44.79 ms) | Detecções: 130 (snake:112 scorp:18 spider:0)
+[00:57:37]     → [6/6] yolo26n_640_ncnn_model
+[00:58:25]       ✓ 9.5 FPS (105.26 ms) | Detecções: 100 (snake:92 scorp:6 spider:2)
+[00:58:25]     → Pipeline Hibrido MOG2 (yolo26n_416, 100% dos frames + preview MP4)
+[00:59:40]       ✓ MOG2 concluido: 600/600 inferencias (0.0% economizadas) | preview salvo
+
+[00:59:40]   === Video 5/7: 05_scorpion_multiplos_1080p.mp4 ===
+[00:59:46]   Video: 05_scorpion_multiplos_1080p.mp4 | 1280x720 @ 29.97fps | 900 frames (30.03s) | Amostra 6 modelos: 300 frames
+[00:59:46]     → [1/6] yolov8n_416_ncnn_model
+[01:00:15]       ✓ 22.09 FPS (45.26 ms) | Detecções: 248 (snake:17 scorp:207 spider:24)
+[01:00:15]     → [2/6] yolov8n_640_ncnn_model
+[01:01:03]       ✓ 9.61 FPS (104.04 ms) | Detecções: 257 (snake:14 scorp:224 spider:19)
+[01:01:03]     → [3/6] yolo11n_416_ncnn_model
+[01:01:33]       ✓ 21.45 FPS (46.61 ms) | Detecções: 214 (snake:13 scorp:191 spider:10)
+[01:01:33]     → [4/6] yolo11n_640_ncnn_model
+[01:02:22]       ✓ 9.18 FPS (108.9 ms) | Detecções: 196 (snake:11 scorp:176 spider:9)
+[01:02:22]     → [5/6] yolo26n_416_ncnn_model
+[01:02:52]       ✓ 22.36 FPS (44.72 ms) | Detecções: 210 (snake:34 scorp:166 spider:10)
+[01:02:52]     → [6/6] yolo26n_640_ncnn_model
+[01:03:40]       ✓ 9.5 FPS (105.27 ms) | Detecções: 232 (snake:24 scorp:203 spider:5)
+[01:03:40]     → Pipeline Hibrido MOG2 (yolo26n_416, 100% dos frames + preview MP4)
+[01:05:28]       ✓ MOG2 concluido: 900/900 inferencias (0.0% economizadas) | preview salvo
+
+[01:05:28]   === Video 6/7: 06_scorpion_cimento_externo.mp4 ===
+[01:05:31]   Video: 06_scorpion_cimento_externo.mp4 | 720x1280 @ 30.0fps | 450 frames (15.0s) | Amostra 6 modelos: 300 frames
+[01:05:31]     → [1/6] yolov8n_416_ncnn_model
+[01:06:01]       ✓ 22.23 FPS (44.98 ms) | Detecções: 81 (snake:51 scorp:25 spider:5)
+[01:06:01]     → [2/6] yolov8n_640_ncnn_model
+[01:06:48]       ✓ 9.62 FPS (103.95 ms) | Detecções: 108 (snake:53 scorp:48 spider:7)
+[01:06:48]     → [3/6] yolo11n_416_ncnn_model
+[01:07:18]       ✓ 21.55 FPS (46.41 ms) | Detecções: 68 (snake:19 scorp:44 spider:5)
+[01:07:19]     → [4/6] yolo11n_640_ncnn_model
+[01:08:07]       ✓ 9.18 FPS (108.93 ms) | Detecções: 22 (snake:18 scorp:3 spider:1)
+[01:08:08]     → [5/6] yolo26n_416_ncnn_model
+[01:08:37]       ✓ 22.42 FPS (44.6 ms) | Detecções: 118 (snake:44 scorp:70 spider:4)
+[01:08:37]     → [6/6] yolo26n_640_ncnn_model
+[01:09:25]       ✓ 9.53 FPS (104.95 ms) | Detecções: 81 (snake:34 scorp:47 spider:0)
+[01:09:25]     → Pipeline Hibrido MOG2 (yolo26n_416, 100% dos frames + preview MP4)
+[01:10:21]       ✓ MOG2 concluido: 450/450 inferencias (0.0% economizadas) | preview salvo
+
+[01:10:21]   === Video 7/7: 07_spider_armadeira_residencial.mp4 ===
+[01:10:21]   Video: 07_spider_armadeira_residencial.mp4 | 640x780 @ 29.97fps | 210 frames (7.01s) | Amostra 6 modelos: 210 frames
+[01:10:21]     → [1/6] yolov8n_416_ncnn_model
+[01:10:42]       ✓ 22.4 FPS (44.65 ms) | Detecções: 208 (snake:0 scorp:10 spider:198)
+[01:10:42]     → [2/6] yolov8n_640_ncnn_model
+[01:11:15]       ✓ 9.54 FPS (104.87 ms) | Detecções: 206 (snake:0 scorp:10 spider:196)
+[01:11:16]     → [3/6] yolo11n_416_ncnn_model
+[01:11:37]       ✓ 21.73 FPS (46.01 ms) | Detecções: 210 (snake:0 scorp:17 spider:193)
+[01:11:37]     → [4/6] yolo11n_640_ncnn_model
+[01:50:37]   Video: 07_spider_armadeira_residencial.mp4 | 640x780 @ 29.97fps | 210 frames (7.01s) | Amostra 6 modelos: 210 frames
+[01:50:37]     → [1/6] yolov8n_416_ncnn_model
+[01:50:58]       ✓ 22.32 FPS (44.8 ms) | Detecções: 208 (snake:0 scorp:10 spider:198)
+[01:50:59]     → [2/6] yolov8n_640_ncnn_model
+[01:51:32]       ✓ 9.54 FPS (104.79 ms) | Detecções: 206 (snake:0 scorp:10 spider:196)
+[01:51:32]     → [3/6] yolo11n_416_ncnn_model
+[01:51:53]       ✓ 21.81 FPS (45.86 ms) | Detecções: 210 (snake:0 scorp:17 spider:193)
+[01:51:53]     → [4/6] yolo11n_640_ncnn_model
+[01:52:28]       ✓ 9.1 FPS (109.88 ms) | Detecções: 195 (snake:0 scorp:10 spider:185)
+[01:52:28]     → [5/6] yolo26n_416_ncnn_model
+[01:52:48]       ✓ 22.7 FPS (44.06 ms) | Detecções: 205 (snake:0 scorp:12 spider:193)
+[01:52:49]     → [6/6] yolo26n_640_ncnn_model
+[01:53:22]       ✓ 9.42 FPS (106.1 ms) | Detecções: 197 (snake:0 scorp:6 spider:191)
+[01:53:23]     → Pipeline Hibrido MOG2 (yolo26n_416, 100% dos frames + preview MP4)
+[01:53:38]       ✓ MOG2 concluido: 124/210 inferencias (41.0% economizadas) | preview salvo
+

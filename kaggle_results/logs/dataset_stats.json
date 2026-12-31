@@ -1,0 +1,25 @@
+{
+  "per_class_total": {
+    "snake": 4000,
+    "scorpion": 4000,
+    "spider": 4000
+  },
+  "splits": {
+    "train": {
+      "snake": 2800,
+      "scorpion": 2800,
+      "spider": 2800
+    },
+    "val": {
+      "snake": 800,
+      "scorpion": 800,
+      "spider": 800
+    },
+    "test": {
+      "snake": 400,
+      "scorpion": 400,
+      "spider": 400
+    }
+  },
+  "skipped_corrupt": 0
+}

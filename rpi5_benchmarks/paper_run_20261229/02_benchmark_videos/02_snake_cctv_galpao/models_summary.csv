@@ -1,0 +1,7 @@
+video,model,imgsz,frames_tested,mean_ms,std_ms,p50_ms,p95_ms,min_ms,max_ms,fps,ram_mb_mean,ram_mb_max,cpu_temp_max_c,throttled,total_detections,frames_with_detections,snake_count,scorpion_count,spider_count,avg_conf
+02_snake_cctv_galpao.mp4,yolov8n_416_ncnn_model,416,300,44.15,1.7,43.99,47.35,43.14,68.35,22.65,693.0,693.0,56.5,throttled=0x50000,198,198,198,0,0,0.482
+02_snake_cctv_galpao.mp4,yolov8n_640_ncnn_model,640,300,103.67,1.56,103.54,103.92,103.06,124.85,9.65,712.6,712.7,57.1,throttled=0x50000,0,0,0,0,0,0.0
+02_snake_cctv_galpao.mp4,yolo11n_416_ncnn_model,416,300,45.02,1.42,44.79,45.45,44.59,68.92,22.21,712.7,712.7,57.1,throttled=0x50000,86,86,79,7,0,0.413
+02_snake_cctv_galpao.mp4,yolo11n_640_ncnn_model,640,300,108.69,1.83,108.45,108.89,108.07,129.29,9.2,712.1,717.3,57.6,throttled=0x50000,0,0,0,0,0,0.0
+02_snake_cctv_galpao.mp4,yolo26n_416_ncnn_model,416,300,43.45,3.7,42.96,43.26,42.76,91.19,23.01,712.6,712.6,57.6,throttled=0x50000,0,0,0,0,0,0.0
+02_snake_cctv_galpao.mp4,yolo26n_640_ncnn_model,640,300,105.05,1.0,104.93,105.56,104.43,121.28,9.52,712.6,717.3,57.6,throttled=0x50000,25,25,25,0,0,0.377

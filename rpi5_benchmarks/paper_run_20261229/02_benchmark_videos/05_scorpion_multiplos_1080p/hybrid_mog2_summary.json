@@ -1,0 +1,10 @@
+{
+  "video": "05_scorpion_multiplos_1080p.mp4",
+  "total_frames": 900,
+  "inferences_executed": 900,
+  "triggered_motion": 900,
+  "triggered_idle": 0,
+  "inferences_saved_pct": 0.0,
+  "mean_inf_ms": 45.36,
+  "total_detections": 616
+}

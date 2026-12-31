@@ -1,0 +1,10 @@
+{
+  "video": "01_snake_galpao_rural.mp4",
+  "total_frames": 900,
+  "inferences_executed": 897,
+  "triggered_motion": 897,
+  "triggered_idle": 0,
+  "inferences_saved_pct": 0.3,
+  "mean_inf_ms": 45.45,
+  "total_detections": 308
+}
